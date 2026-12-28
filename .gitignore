@@ -1,0 +1,32 @@
+# Raw clinical datasets (NEVER commit raw patient data)
+data/
+coherent-clinical-data-csv/
+sample_data/
+*.csv
+
+# Generated databases
+*.db
+*.duckdb
+*.duckdb.wal
+*.sqlite
+*.sqlite3
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Environment & secrets
+.env
+.env.*
+*.key
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
